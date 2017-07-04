@@ -1,0 +1,59 @@
+# rgsoc daily log
+
+## week 1
+
+### 2017/07/03 Monday
+
+chris:
+- researched clojure and clojurescript dev tools, began to install them
+- set up atom editor for clj(s) development (proto-repl, linting, ..)
+- learn about and write some reagent
+ 
+Saskia: 
+- set up or got familiar with CLJS and Dirac DevTools, re-frame-trace
+- Organize coaching times (doodle, email…)
+- Organize kick-off team call (doodle)
+- Having lunch with our supervisor
+- Learn about how reagent works and experiment with sample project
+
+### 2017/07/04 Tuesday
+
+Chris: 
+- call with project mentor in the early morning
+- meet our second hosting company, Bitcrowd! their office is so excellent.
+- learned so much clojure! (yay atoms)
+- pair-programmed with saskia!
+- learned more reagent! wrote reagent working along with a sample project from [Lambda Island] screencasts (:
+- learned about using javascript within clojurescript
+- got proto-repl _mostly_ workly on atom :’D took some time to learn some sweet shortcuts
+- ate a burger for America’s bday
+
+Saskia: 
+- First Weekly call with project mentor
+- getting to know our second hosting company
+- Putting together workflow for daily and weekly schedules
+- Fill in coaches profiles in Trello: 
+- overview of availability and individual preferences
+- document most important things from call with our mentor
+- Install react browser extension
+- Watch react in CLJS screencasts
+- Work on calculator in react 
+- create Wiki on Github
+- Organize Trello board for easier understanding
+
+### Review
+
+### GOALS
+- set up work environment
+- organize workflow and coaching schedules
+- get familiar with reagent and re-frame
+- start self-hosted CLJS project
+
+### THIS WEEK
+### NEXT WEEK
+### PROBLEMS
+### QUESTIONS
+### OTHER INFOS
+### COACHING REQUESTS
+ 
+ 
