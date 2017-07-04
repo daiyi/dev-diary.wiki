@@ -1,4 +1,4 @@
-knowledge base!
+[daily log!](https://github.com/daiyi/dev-diary/wiki/daily-log)
 
 ## ClojureScript
 
