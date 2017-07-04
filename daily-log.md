@@ -41,6 +41,12 @@ Saskia:
 - create Wiki on Github
 - Organize Trello board for easier understanding
 
+### 2017/07/05 Wednesday
+
+chris:
+- try this solution for getting proto-repl working https://clojurescript.org/tools/atom
+
+
 ### Review
 
 ### GOALS
