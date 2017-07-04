@@ -14,6 +14,4 @@ knowledge base!
 
 ## re-frame
 
-### First Commits
-
-`https://github.com/Day8/re-frame/commits/master?after=98bf0ae79ea2ae0507471c19ec0bed32c0bb75fd+1235`
+### [First Commits](https://github.com/Day8/re-frame/commits/master?after=98bf0ae79ea2ae0507471c19ec0bed32c0bb75fd+1235)
