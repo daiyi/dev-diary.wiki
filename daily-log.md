@@ -45,6 +45,10 @@ Saskia:
 
 chris:
 - try this solution for getting proto-repl working https://clojurescript.org/tools/atom
+- lots of emails and chasing down people to schedule weekly coaching meetings
+- first all-hands with all the coaches and supervisor!
+- learning about using javascript in clojurescript, try out in sample project
+- untangle my learning notebook!
 
 saskia: 
 - kick-off call with supervisor and coaches
