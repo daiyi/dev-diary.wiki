@@ -54,6 +54,7 @@ chris:
 - first all-hands with all the coaches and supervisor!
 - learning about using javascript in clojurescript, try out in sample project
 - untangle my learning notebook!
+- struggled with figwheel........
 
 saskia: 
 
