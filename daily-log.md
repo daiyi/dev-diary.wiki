@@ -47,6 +47,7 @@ chris:
 - try this solution for getting proto-repl working https://clojurescript.org/tools/atom
 
 saskia: 
+- kick-off call with supervisor and coaches
 - write emails for coaching times
     + individual contact to all six coaches to figure out schedules 
     + figured out meetings and preferences for everyone, yay!
