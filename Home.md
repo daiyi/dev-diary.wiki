@@ -1,5 +1,7 @@
 [daily log!](https://github.com/daiyi/dev-diary/wiki/daily-log)
 
+[RGSoC blog](https://github.com/daiyi/dev-diary/wiki/RGSoC-blog)
+
 ## ClojureScript
 
 ### Tooling
