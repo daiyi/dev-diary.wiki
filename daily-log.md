@@ -46,6 +46,21 @@ Saskia:
 chris:
 - try this solution for getting proto-repl working https://clojurescript.org/tools/atom
 
+saskia: 
+- write emails for coaching times
+    + individual contact to all six coaches to figure out schedules 
+    + figured out meetings and preferences for everyone, yay!
+- start introduction blog post for official RGSoC blog
+    + deadline tomorrow!
+    + start collecting ideas and writing
+- organize knowledge base
+    + create file structure that allows easy arrangement of knowledge
+    + goal: collect everything we learn in our own Clojure Wiki!
+- watch Reagent screencast
+    + understand basics of Reagent
+    + play around with kanban example
+    + understand what cursors are and how they work
+
 
 ### Review
 
