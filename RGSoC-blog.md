@@ -1,4 +1,4 @@
-# Team Clojurians
+# Introduction
 
 
 - how we found out about RGSoC
