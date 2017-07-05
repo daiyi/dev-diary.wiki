@@ -5,11 +5,13 @@
 ### 2017/07/03 Monday
 
 chris:
+
 - researched clojure and clojurescript dev tools, began to install them
 - set up atom editor for clj(s) development (proto-repl, linting, ..)
 - learn about and write some reagent
  
 Saskia: 
+
 - set up or got familiar with CLJS and Dirac DevTools, re-frame-trace
 - Organize coaching times (doodle, email…)
 - Organize kick-off team call (doodle)
@@ -19,6 +21,7 @@ Saskia:
 ### 2017/07/04 Tuesday
 
 Chris: 
+
 - call with project mentor in the early morning
 - meet our second hosting company, Bitcrowd! their office is so excellent.
 - learned so much clojure! (yay atoms)
@@ -29,6 +32,7 @@ Chris:
 - ate a burger for America’s bday
 
 Saskia: 
+
 - First Weekly call with project mentor
 - getting to know our second hosting company
 - Putting together workflow for daily and weekly schedules
@@ -44,6 +48,7 @@ Saskia:
 ### 2017/07/05 Wednesday
 
 chris:
+
 - try this solution for getting proto-repl working https://clojurescript.org/tools/atom
 - lots of emails and chasing down people to schedule weekly coaching meetings
 - first all-hands with all the coaches and supervisor!
@@ -51,6 +56,7 @@ chris:
 - untangle my learning notebook!
 
 saskia: 
+
 - kick-off call with supervisor and coaches
 - write emails for coaching times
     + individual contact to all six coaches to figure out schedules 
