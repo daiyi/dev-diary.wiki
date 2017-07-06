@@ -30,5 +30,6 @@ install locally because
         `:dependencies [[binaryage/dirac "<DIRAC-VERSION>"]] ;; Use Clojars version`
 
         `:dependencies [[binaryage/dirac "RELEASE"]]`
+- [example project](https://github.com/binaryage/dirac-sample)
 
 # re-frame trace
