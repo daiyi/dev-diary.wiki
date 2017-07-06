@@ -4,11 +4,11 @@
 
 ## ClojureScript
 
-### Tooling
+### [Tooling](https://github.com/daiyi/dev-diary/wiki/CLJS-tooling)
 
-- [CLJS DevTools](https://github.com/binaryage/cljs-devtools)
-- [Dirac DevTools](https://github.com/binaryage/dirac)
-- [re-frame-trace](https://github.com/Day8/re-frame-trace)
+- [CLJS DevTools](https://github.com/daiyi/dev-diary/wiki/CLJS-tooling#cljs-devtools) [[github](https://github.com/binaryage/cljs-devtools)]
+- [Dirac DevTools](https://github.com/daiyi/dev-diary/wiki/CLJS-tooling#dirac-devtools) [[github](https://github.com/binaryage/dirac)]
+- [re-frame-trace](https://github.com/daiyi/dev-diary/wiki/CLJS-tooling#re-frame-trace) [[github](https://github.com/Day8/re-frame-trace)]
 
 
 ## reagent
