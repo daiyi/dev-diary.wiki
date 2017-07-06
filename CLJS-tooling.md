@@ -4,6 +4,7 @@
 
 - maintains a set of patches rolling on top of Chrome DevTools
     + adding ClojureScript support
+- [installation instructions](https://github.com/binaryage/dirac/blob/master/docs/installation.md)
 
 ## Setup for Linux
 
