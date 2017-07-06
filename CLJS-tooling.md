@@ -1,3 +1,5 @@
+# CLJS DevTools
+
 # Dirac DevTools
 
 - maintains a set of patches rolling on top of Chrome DevTools
@@ -28,3 +30,5 @@ install locally because
         `:dependencies [[binaryage/dirac "<DIRAC-VERSION>"]] ;; Use Clojars version`
 
         `:dependencies [[binaryage/dirac "RELEASE"]]`
+
+# re-frame trace
