@@ -20,9 +20,7 @@ install locally because
 - set dependency
     + specific version
         * best practice
-```
-:dependencies [[binaryage/dirac "1.2.12"]]
-```
+        `:dependencies [[binaryage/dirac "1.2.12"]]`
     + latest released version
         * only if you using Chrome Extension (automatical updates)
 ```
