@@ -82,6 +82,16 @@ chris:
 * wrote rgsoc intro blog post, which took way longer than expected but it's done!
 * learning about component systems
 
+saskia: 
+
+* write introductory blog post for official RGSoC site -> open PR
+* finish setting up dev tools
+    * get dirac to work, yay!
+    * document tooling process
+* solve 4clojure \#143 dot product
+* continue watching Reagent screencasts
+* research self-hosted CLJS
+
 
 ### Review
 
