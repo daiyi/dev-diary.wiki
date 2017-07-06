@@ -1,4 +1,19 @@
+---
+title: Introducing Team Clojurians
+layout: post
+created_at: Thu July 6 2017
+permalink: blog/introduction
+current: blog
+author: Saskia and Chris
+twitter: lipskasa
+categories:
+- student-posts
+---
+
 We are [Saskia](https://twitter.com/lipskasa) and [Chris](https://twitter.com/daiyitastic) working together on [re-frame](https://github.com/Day8/re-frame) from Berlin. It still feels a bit unreal that our summer of code has finally started this week.
+
+![Saskia and Chris](/img/blog/2017/saskia-and-daiyi_xl.jpg)
+*image drawn by Chris Sun*
 
 ## about us!
 
@@ -14,11 +29,13 @@ We have [ClojureBridge Berlin](http://clojurebridge-berlin.org/) and the greater
 
 Sometime last year, we'd both seen _the same tweet_ about RGSoC from our mutual friend and notable clojurian [Arne](https://twitter.com/plexus):
 
-[img]
+![plexus rgsoc tweet](/img/blog/2016/plexus-rgsoc-tweet.jpg) 
+*screenshot taken by Chris Sun*  
 
 **Saskia**: RGSoC and re-frame had been on the back of my head for a while already, as I remember having seen that tweet. I thought I wouldn't be able to participate, as I had a job that I wanted to continue over the summer. To my surprise and luck, my job ended one day before the applications opened. From there, everything seemed to fall into place. We didn't know each other, but a friend pointed me (Saskia) to this tweet that Chris had posted:
 
-[img]
+![looking for teammate tweet](/img/blog/2016/clj-teammate-tweet.png) 
+*screenshot taken by Saskia Lindner*
 
 Chris and I got connected, I went to the ClojureD conference here in Berlin where I got the chance to talk to many people from the community and we found six coaches who were willing to support us for this project.
 
@@ -46,14 +63,6 @@ So many exciting things are ahead of us, we can't wait!
 
 [img]
 
-
-
-
-excitement and passion for Clojure
-re-frame, project maintainers in Australia and New Zealand
-
 In two weeks, there will be another Clojure conference here in Berlin where we will get to meet a lot of people of the global community.
 
 This summer we both want to improve our ability to understand large codebases and to contribute to complex existing projects, practice communicating with maintainers and project leaders, gain more experience with the Clojure tooling systems, write better tests, and have a more intuitive grasp of idiomatic Clojure. We are also really curious to learn more about how ClojureScript works underneath the hood for a deeper understanding. Because that isn't enough work already we also decided to keep a [developer diary](http://daiyi.co/dev-diary) once we realised that we both had goals to improve our technical writing, and we're challenging each other to write one post per week.
-
-writing letters to ourselves!
