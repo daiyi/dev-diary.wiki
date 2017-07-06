@@ -6,7 +6,7 @@ Chris is nomadic, originally from California, and Saskia lives in Berlin.
 
 **Chris**:
 
-**Saskia**: fueled by movement, connection and music - huge curiosity for life - exploring. learning. sharing. - will finish her studies this summer!
+**Saskia**: fueled by movement, connection and music - huge curiosity for life - exploring learning sharing - will finish her studies this summer!
 
 ## so how did we meet??
 
