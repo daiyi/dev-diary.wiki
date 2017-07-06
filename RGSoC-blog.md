@@ -1,3 +1,15 @@
+---
+title: Introducing Team Clojurians
+layout: post
+created_at: Thu July 6 2017
+permalink: blog/introduction
+current: blog
+author: Chris and Saskia
+twitter: daiyitastic
+categories:
+- student-posts
+---
+
 We are [Saskia](https://twitter.com/lipskasa) and [Chris](https://twitter.com/daiyitastic) working together on [re-frame](https://github.com/Day8/re-frame) from Berlin. It still feels a bit unreal that our summer of code has finally started this week.
 
 ## about us!
