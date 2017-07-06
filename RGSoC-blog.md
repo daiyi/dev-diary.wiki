@@ -21,7 +21,7 @@ Chris is nomadic, originally from California, and Saskia lives in Berlin.
 
 **Chris**: likes riding bicycles and motorcycles, climbing mountains, currently wondering how they somehow ended up stranded in the flattest part of Germany. Strengths: drinking a liter of tea and a liter of coffee per day without dying, aggressively subtweeting people who disrespect front-end engineering. Weaknesses: difficulty taking things seriously, can't resist purchasing every interesting art supply and cute sketchbook they set their eyes on.
 
-**Saskia**: fueled by movement, connection and music - huge curiosity for life - exploring learning sharing - will finish her studies this summer!
+**Saskia**: fueled by movement, connection and music - huge curiosity for life - exploring learning sharing - will finish my studies this summer!
 
 ## so how did we meet??
 
