@@ -73,6 +73,15 @@ saskia:
     + play around with kanban example
     + understand what cursors are and how they work
 
+### 2017/07/06 Thursday
+
+chris: 
+
+* finally figured out using figwheel from proto-repl from within atom. ;-;
+* and also set up dirac! after juggling around all my chrome installations
+* wrote rgsoc intro blog post, which took way longer than expected but it's done!
+* learning about component systems
+
 
 ### Review
 
