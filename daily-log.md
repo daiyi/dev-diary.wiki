@@ -125,3 +125,29 @@ saskia:
 ### QUESTIONS
 ### OTHER INFOS
 ### COACHING REQUESTS
+
+
+## week 2
+
+### 2017/07/10 Monday
+
+- organizational things (schedule coaching times for the week, send out weekly review etc.)
+- set up basic project for an online CLJS editor 
+    - checkout similar projects
+    - get to evaluate an expression that the user types in
+- coaching with Dave
+    - conversation about good documentation
+        * looking at different examples
+        * understanding how re-frame's documentation can be improved specifically
+    - dev environment
+        * set up emacs configuration and run Clojure repl within emacs
+
+### Review
+
+#### GOALS
+#### THIS WEEK
+##### NEXT WEEK
+#### PROBLEMS
+#### QUESTIONS
+#### OTHER INFOS
+#### COACHING REQUESTS
