@@ -1,5 +1,3 @@
-## learning schedule
-
 _goal_: one screen cast a day!
 
 1. july 3-7: clojurescript & reagent
