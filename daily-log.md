@@ -1,5 +1,26 @@
 # rgsoc daily log
 
+
+## week 2
+
+### 2017/07/10 Monday
+
+- organizational things
+    - schedule coaching times for the week
+    - send out weekly review
+    - make a learning schedule
+- set up basic project for an online CLJS editor 
+    - checkout similar projects
+    - get to evaluate an expression that the user types in
+- watch final reagent screencast
+- coaching with Dave
+    - conversation about good documentation
+        * looking at different examples
+        * understanding how re-frame's documentation can be improved specifically
+    - dev environment
+        * set up emacs configuration and run Clojure repl within emacs
+
+
 ## week 1
 
 ### 2017/07/03 Monday
@@ -127,20 +148,7 @@ saskia:
 ### COACHING REQUESTS
 
 
-## week 2
 
-### 2017/07/10 Monday
-
-- organizational things (schedule coaching times for the week, send out weekly review etc.)
-- set up basic project for an online CLJS editor 
-    - checkout similar projects
-    - get to evaluate an expression that the user types in
-- coaching with Dave
-    - conversation about good documentation
-        * looking at different examples
-        * understanding how re-frame's documentation can be improved specifically
-    - dev environment
-        * set up emacs configuration and run Clojure repl within emacs
 
 ### Review
 
