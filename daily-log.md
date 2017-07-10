@@ -116,10 +116,9 @@ saskia:
 - work on re-frame examples
     - checkout other projects
     - write small sample applications
-
-#### re-frame online editor
-- start working on self-hosted CLJS project
-- goal until end of week: user can edit code and see a running example
+- re-frame online editor
+    - start working on self-hosted CLJS project
+    - goal until end of week: user can edit code and see a running example
 
 
 ### PROBLEMS
