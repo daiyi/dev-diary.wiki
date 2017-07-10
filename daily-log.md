@@ -102,10 +102,27 @@ saskia:
 - start self-hosted CLJS project
 
 ### THIS WEEK
+
+- setup of dev environment
+- organize workflow and coaching schedules
+- kick-off team call
+- write first official blog post
+- create Wiki on Github for gathering important information
+- learn how to use JS functionalities in CLJS
+- work through reagent videos and examples -> experiment!
+
 ### NEXT WEEK
+
+- work on re-frame examples
+    - checkout other projects
+    - write small sample applications
+
+#### re-frame online editor
+- start working on self-hosted CLJS project
+- goal until end of week: user can edit code and see a running example
+
+
 ### PROBLEMS
 ### QUESTIONS
 ### OTHER INFOS
 ### COACHING REQUESTS
- 
- 
