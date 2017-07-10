@@ -1,7 +1,7 @@
 # Documentation 
 
 - [daily log!](https://github.com/daiyi/dev-diary/wiki/daily-log)
-- [learning schedule(https://github.com/daiyi/dev-diary/wiki/learning-schedule)
+- [learning schedule](https://github.com/daiyi/dev-diary/wiki/learning-schedule)
 - [RGSoC blog](https://github.com/daiyi/dev-diary/wiki/RGSoC-blog)
 
 
