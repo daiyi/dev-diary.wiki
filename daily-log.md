@@ -20,7 +20,7 @@
     - dev environment
         * set up emacs configuration and run Clojure repl within emacs
 
-### 2017/07/11 Monday
+### 2017/07/11 Tuesday
 
 - watch video by Maria Geller about the CLJS compiler
 - coaching with Martin
