@@ -20,6 +20,15 @@
     - dev environment
         * set up emacs configuration and run Clojure repl within emacs
 
+### 2017/07/11 Monday
+
+- watch video by Maria Geller about the CLJS compiler
+- coaching with Martin
+    - checkout klipse plugin
+    - adjust it for our purpose
+- continue reading re-frame documentation
+- set up example re-frame project for experimentation
+
 
 ## week 1
 
