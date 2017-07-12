@@ -29,6 +29,15 @@
 - continue reading re-frame documentation
 - set up example re-frame project for experimentation
 
+### 2017/07/12 Wednesday
+
+- coaching with Jack 
+    - discuss questions about workflow, REPLs and goal of our project
+    - set up dirac for example project
+    - code walkthrough of example re-frame project
+- pairing on reagent sample project
+    - first achievements! 
+
 
 ## week 1
 
