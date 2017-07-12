@@ -16,6 +16,10 @@
 
 # reagent
 
+## Resources
+
+[Guide to Reagent](https://purelyfunctional.tv/guide/reagent/)
+
 
 # re-frame
 
