@@ -78,6 +78,11 @@
 
 #### QUESTIONS
 
+- how do we set up dirac? 
+- after that, how do we set up the tracing tool with dirac? (the keybinding problem)
+- why is there a re-frame-trace and re-frame-tracer?
+- editor: ????
+
 
 ## week 1
 
