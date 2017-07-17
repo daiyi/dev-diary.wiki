@@ -78,10 +78,17 @@
 
 #### QUESTIONS
 
-- how do we set up dirac? 
+- how do we set up dirac in leningen?
+  - we got it working in boot (....but we don't understand how boot works)
+  - how important is dirac? do we NEED to develop with dirac on the tracer?
 - after that, how do we set up the tracing tool with dirac? (the keybinding problem)
 - why is there a re-frame-trace and re-frame-tracer?
-- editor: ????
+- re-frame-trace: 
+  - what is the intended end-goal?
+- editor:
+  - what is the intended end-goal
+- revisit timeline
+  - what is our roadmap for the summer?
 
 
 ## week 1
