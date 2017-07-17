@@ -38,6 +38,46 @@
 - pairing on reagent sample project
     - first achievements! 
 
+### 2017/07/13 Thursday
+
+- catching up on reagent screencasts
+- played around with reagent component libraries
+- super super super close to becoming one of the first humans we know to be successful dirac-devtools users. maybe tomorrow will be the day!
+- gained clarity on our project for the next couple weeks
+- set up re-frame playground project to demo re-frame projects on the internets, will work on this throughout the next week
+- drew a profile photo for saskia!
+
+### 2017/07/14 Friday
+
+- met with our coach Matt in the morning! We went further in the discussion of the clojurescript compiler, getting more details on namespaces and classpath and macros and dependency bundling, and did some demos
+- ate vegan curry for lunch because we cooked too much the night before :D
+- pair programming on a re-frame app
+- writing up notes about clojurescript compiler into a blog post (:
+
+### Review
+
+#### LAST WEEK
+
+- finish watching screencasts about reagent
+- pair program on sample reagent programs 
+- get dirac to work in example project (except for REPL integration)
+- read re-frame documentation (application state, initial code walkthrough, mental model omnibus)
+- cljs editor
+    - learn about CLJS compiler
+    - set up example editor using Klipse
+    - figure out benefits and drawbacks of using Klipse or cljs-live
+
+##### THIS WEEK
+
+- work on steps to finish re-frame editor project
+- pair programm on sample projects 
+    - learn how to debug CLJS
+- go to EuroClojure!! 
+
+#### PROBLEMS
+
+#### QUESTIONS
+
 
 ## week 1
 
