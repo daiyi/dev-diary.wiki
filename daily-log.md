@@ -10,6 +10,9 @@
 
 ### 2017/07/18 Tuesday
 
+- weekly update with project Mentor
+    - figure out exact requirements in order to finish editor project
+    - talk about dirac and re-frame trace
 - coaching with Ezequiel
 - task of the day: work on live editor to fulfill missing requirements
     - implement loading code from gists
