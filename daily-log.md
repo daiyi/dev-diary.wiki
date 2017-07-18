@@ -1,5 +1,23 @@
 # rgsoc daily log
 
+## week 2
+
+### 2017/07/17 Monday
+
+- Saskia pair programmed with Dave
+- Chris looked at boot with Martin. Well it appears dirac works with boot (': 
+- installed and played around with re-frisk and re-frame-trace
+
+### 2017/07/18 Tuesday
+
+- coaching with Ezequiel
+- task of the day: work on live editor to fulfill missing requirements
+    - implement loading code from gists
+    - do styling and instructions
+    - create example gist from re-frame simple example to link from documentation
+    - start making a template gist
+- starting to look into re-frame trace to prepare for conversation with Daniel on Thursday
+
 
 ## week 2
 
