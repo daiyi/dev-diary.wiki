@@ -1,6 +1,6 @@
 # rgsoc daily log
 
-## week 2
+## week 3
 
 ### 2017/07/17 Monday
 
