@@ -21,6 +21,39 @@
     - start making a template gist
 - starting to look into re-frame trace to prepare for conversation with Daniel on Thursday
 
+### 2017/07/19 Wednesday
+
+- coaching with Jack 
+   - start looking into re-frame-trace
+   - trying to set it up for development -> not clear how to do it 
+   - pair-programming on sample reagent project 
+- lunch with three of our coaches and people from Nextjournal
+   - many interesting conversations about ClojureScript and pre-compiled dependencies (cljs-live!)
+- look more into re-frame-trace
+- start writing blog post
+
+### 2017/07/20 Thursday
+
+- first day of EuroClojure Berlin
+- talks about
+    - data science in Clojure
+    - experience story about moving from Go to Clojure
+    - collaborative web apps with ClojureScript
+    - Clojure dependencies
+    - artificial intelligence talks
+- taking notes to prepare blog post
+
+### 2017/07/21 Friday
+
+- second day of EuroClojure Berlin
+- talks about
+    - probabilistic programming in Clojure
+    - distributed systems
+    - using react native to launch iOS/android app
+    - repl-driven development with unravel
+    - generative programming
+- overall: so many great conversations and tons of inspiration!
+
 
 ## week 2
 
