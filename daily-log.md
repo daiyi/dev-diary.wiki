@@ -1,5 +1,16 @@
 # rgsoc daily log
 
+## week 4
+
+### 2017/07/24 Monday
+
+- worked on the re-frame code demo page:
+  + separated out pages for demos and instructions
+  + cleaned up the landing page to show a blank editor and list of examples
+- started looking into re-frame-trace issues!
+  + most urgently, try to get the trace panel to not pick up the styles of its host page, which can render it completely unreadable.
+- investigated options for css preprocessing in clojurescript
+
 ## week 3
 
 ### 2017/07/17 Monday
