@@ -17,9 +17,15 @@
     - go through questions about re-playground and re-frame trace
 - organize notes from manual to digital form
 - re-playground
+    - move the project to its final resting place within the Day8 org
     - add instruction modal
     - write re-frame template gist
     - add reagent color sorting to demos
+    - general polishing
+- worked on issues for re-frame-trace!
+  - make the panel only render once
+  - worked on improving documentation about installation and setting up the project for dev
+  - research making the CSS not inline
 - read one page of re-frame's documentation 
 - send weekly review
 
