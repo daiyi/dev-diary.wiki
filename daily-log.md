@@ -11,6 +11,18 @@
   + most urgently, try to get the trace panel to not pick up the styles of its host page, which can render it completely unreadable.
 - investigated options for css preprocessing in clojurescript
 
+### 2017/07/25 Tuesday
+
+- weekly meeting with Daniel Compton
+    - go through questions about re-playground and re-frame trace
+- organize notes from manual to digital form
+- re-playground
+    - add instruction modal
+    - write re-frame template gist
+    - add reagent color sorting to demos
+- read one page of re-frame's documentation 
+
+
 ## week 3
 
 ### 2017/07/17 Monday
