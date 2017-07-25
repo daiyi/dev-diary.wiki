@@ -21,6 +21,7 @@
     - write re-frame template gist
     - add reagent color sorting to demos
 - read one page of re-frame's documentation 
+- send weekly review
 
 
 ## week 3
