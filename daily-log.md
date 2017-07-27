@@ -29,6 +29,32 @@
 - read one page of re-frame's documentation 
 - send weekly review
 
+### 2017/07/26 Wednesday
+
+- had an awesome coaching session with Jack this morning! 
+  + went through re-frame-trace's logic for filtering
+  + learned about clojure compose, partials, and transducers!!
+  + made some design decisions for handling multiple filters
+  + went over how to implement better logic for filtering
+- cleaned up the styles for the trace panel, it's so readable now! <3
+- added logic to inject styles
+- researched how to make CSS note inline by injecting a string
+
+### 2017/07/25 Thursday
+
+### review
+
+#### THIS WEEK
+
+- apply for Clojure/conj grant
+
+#### NEXT WEEK
+
+#### PROBLEMS
+
+#### QUESTIONS
+
+
 
 ## week 3
 
