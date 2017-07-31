@@ -1,5 +1,18 @@
 # rgsoc daily log
 
+## week 5
+
+### 2017/07/31 Tuesday
+
+- work on re-frame trace's filter functionality
+    -  filter logic: refactor code from last week 
+    - UI: enable showing multiple filter items
+        - fix issue of multiple item additions by removing saving on-blur
+        - get it working to add and delete items
+    - coaching with Martin: 
+        - add drop-down with filter types for each filter item
+        - save correct query structure with all required attributes (id, query, filter-type)  
+
 ## week 4
 
 ### 2017/07/24 Monday
