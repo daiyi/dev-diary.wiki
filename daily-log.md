@@ -2,7 +2,7 @@
 
 ## week 5
 
-### 2017/07/31 Tuesday
+### 2017/07/31 Monday
 
 - work on re-frame trace's filter functionality
     -  filter logic: refactor code from last week 
@@ -11,7 +11,11 @@
         - get it working to add and delete items
     - coaching with Martin: 
         - add drop-down with filter types for each filter item
-        - save correct query structure with all required attributes (id, query, filter-type)  
+        - save correct query structure with all required attributes (id, query, filter-type)
+- read documentation
+    - effectful handlers
+- work on blog post
+- format GitBook for documentation
 
 ## week 4
 
