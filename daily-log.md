@@ -26,7 +26,7 @@
     - CSS, traces rendering, filter function
     - exchanging ideas about function naming and general approaches for refactoring code
 
-### 2017/08/01 Wednesday
+### 2017/08/02 Wednesday
 
 - coaching with Jack
     - pairing on filter function: finishing steps!
@@ -34,8 +34,8 @@
 - clean up notes from last week
 - last polishing touches for filter branch
     - parse input for duration correctly and show error when string as input
-- work on re-frame sample project and read resources
-- 
+    - make buttons accessible
+- work on re-frame sample projects and read resources
 
 ## week 4
 
