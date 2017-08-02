@@ -17,6 +17,15 @@
 - work on blog post
 - format GitBook for documentation
 
+### 2017/08/01 Tuesday
+
+- re-playground
+    - work on issue#2: replace instruction link with info icon
+- coaching with Dave
+    - big refactoring! 
+    - CSS, traces rendering, filter function
+    - exchanging ideas about function naming and general approaches for refactoring code
+
 ## week 4
 
 ### 2017/07/24 Monday
