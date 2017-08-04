@@ -37,7 +37,7 @@
     - make buttons accessible
 - work on re-frame sample projects and read resources
 
-### ### 2017/08/03 Thursday
+### 2017/08/03 Thursday
 
 - figure out how to include npm modules into clojurescript projects
 - pull request to cljsjs documentation
@@ -47,6 +47,22 @@
 - rewrite reagent sample app to use re-frame instead
 - watch screencasts about re-frame to get deeper understanding of subscriptions and coeffects!
 - write blog post about goals for this summer
+
+### 2017/08/04 Friday
+
+- coaching with Matt
+    - going through the theory behind re-frame
+    - understanding which parts influence what
+    - discussing how re-frame-trace can be used -> what should the filter functionality provide? 
+        - do we want to be able to allow filtering for events that include one search term OR another?
+    - debugging re-frame sample project: second pair of eyes was very much needed! 
+    - philosophical conversation about coding in general
+- continue working on sample re-frame project
+    - getting to apply learned knowledge about subscriptions from yesterday
+    - tricky because of nesting! 
+    - finish switch from reagent to re-frame 
+    - implement basic functionality of adding, removing, changing skill level and indicating upcoming and current pieces
+-
 
 ## week 4
 
