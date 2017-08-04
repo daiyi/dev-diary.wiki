@@ -37,6 +37,17 @@
     - make buttons accessible
 - work on re-frame sample projects and read resources
 
+### ### 2017/08/03 Thursday
+
+- figure out how to include npm modules into clojurescript projects
+- pull request to cljsjs documentation
+- practice with JS interop
+- add documentation to blog
+- reading about new features of ClojureScript (adding foreign dependencies)
+- rewrite reagent sample app to use re-frame instead
+- watch screencasts about re-frame to get deeper understanding of subscriptions and coeffects!
+- write blog post about goals for this summer
+
 ## week 4
 
 ### 2017/07/24 Monday
