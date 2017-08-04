@@ -62,7 +62,9 @@
     - tricky because of nesting! 
     - finish switch from reagent to re-frame 
     - implement basic functionality of adding, removing, changing skill level and indicating upcoming and current pieces
--
+- adapting Gitbook for re-frame's documentation
+- schedule week ahead
+- work on example for re-frame playground
 
 ## week 4
 
