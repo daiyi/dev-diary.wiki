@@ -1,5 +1,17 @@
 # rgsoc daily log
 
+## week 6
+
+### 2017/08/07 Monday
+
+- send weekly review
+- goal for this week: contact people who have used re-frame more extensively and ask for meeting for lunch
+   - show them the tracing tool and figure out what the needs of the developers are
+- read three re-frame guides on purely functional TV
+    - The Re-frame Building Blocks Guide
+    - A guide to the React Lifecycle Methods for Re-frame
+    - Re-frame, a Visual Explanation
+
 ## week 5
 
 ### 2017/07/31 Monday
