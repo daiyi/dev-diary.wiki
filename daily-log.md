@@ -5,7 +5,7 @@
 ### 2017/07/31 Monday
 
 - work on re-frame trace's filter functionality
-    -  filter logic: refactor code from last week 
+    - filter logic: refactor code from last week 
     - UI: enable showing multiple filter items
         - fix issue of multiple item additions by removing saving on-blur
         - get it working to add and delete items
@@ -65,6 +65,26 @@
 - adapting Gitbook for re-frame's documentation
 - schedule week ahead
 - work on example for re-frame playground
+
+### review
+
+#### LAST WEEK
+
+- re-frame trace tool
+    - finish working on rewriting filter functionality
+    - change UI to single input fields
+    - refactor filtering logic
+- continue learning about reagent and re-frame
+    - go through concepts, read documentation and work through screencasts
+- re-frame sample projects
+    - rewrite project from using reagent to re-frame
+    - understand more about subscriptions
+    - practice JS interop
+- wrote personal blog post about project and goals
+
+#### THIS WEEK
+
+- talk to people who use re-frame and show them re-frame trace to get feedback for which functionality is most needed and understand what the problems are during development
 
 ## week 4
 
