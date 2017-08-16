@@ -1,5 +1,36 @@
 # rgsoc daily log
 
+## week 7
+
+### 2017/08/14 Monday
+
+- focus on drawing lifecycle diagram for re-frame
+    - read github issue about :async feature
+    - read about Tasks, microtasks, queues and schedules
+    - go through documentation: Dominoes 2 and 3 - Event Handlers and Domino 4 - Subscriptions
+    - draw detailed overview of lifecycle to prepare for call with Daniel tomorrow
+
+### 2017/08/16 Tuesday
+
+- two hour call with our mentor
+    - going through the whole life cycle from dispatching events to rendering components
+    - following through code internals of re-frame and reagent to understand how traces can be grouped by epochs
+- coaching with Dave
+- put up pull request for fixing rendering of correct operation names in traces
+- put up pull request for always keeping filter input to top of panel
+
+### 2017/08/16 Wednesday
+
+- coaching with Jack 
+   - talk about general direction of rest of the project
+   - shows us example PR that was small and well thought through, yet it took some time to understand its implications
+        - lesson: keep PR small and break down big tasks to make incremental progress
+   - work on re-frame example project
+- re-frame-trace 
+    - enable show/hide for trace details
+    - open PR
+- organize notes from conversation with Daniel Compton yesterday
+
 ## week 6
 
 ### 2017/08/07 Monday
