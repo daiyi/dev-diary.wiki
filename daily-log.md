@@ -1,5 +1,18 @@
 # rgsoc daily log
 
+## week 8
+
+### 2017/08/23 Wednesday
+
+- re-frame-trace 
+    - update PR for adding filters by selecting
+       - refactor CSS hover state
+    - open PR for showing event params in trace details
+- re-frame example application
+    - add routing for filters
+    - make style changes
+    - learn about routing (bidi)
+
 ## week 7
 
 ### 2017/08/14 Monday
